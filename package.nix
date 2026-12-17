@@ -2,11 +2,11 @@
 
 stdenv.mkDerivation rec {
   pname = "proton-pass-cli";
-  version = "2.8.1";
+  version = "2.8.2";
 
   src = fetchurl {
     url = "https://proton.me/download/pass-cli/${version}/pass-cli-linux-x86_64";
-    sha256 = "d7589cee24326cb8cf839636e979afcfcbbe6518ac6c8d5d903ec613104b1bfe";
+    sha256 = "c23dd5acb5acbc66a6a19741c2e3f36080e949c2e753e23ecf4ced95b8cbe555";
   };
 
   dontUnpack = true;
